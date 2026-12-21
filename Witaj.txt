@@ -1,0 +1,6 @@
+Dodaje
+kilka
+przykladowych
+linijek
+tekstu
+.
