@@ -70,8 +70,8 @@ class Program
                         displayBoard[y, x] = count.ToString()[0];
 
 
-
-                        if (count /*??*/ 0)
+                        // BŁĄD : if (count /*??*/ 0)
+                        if (count == 0)
 
                         {
 
@@ -127,7 +127,7 @@ class Program
 
         char[,] board = new char[height, width];
 
-        Random random = /*??*/
+        Random random = new Random();
 
 
 
@@ -189,7 +189,7 @@ class Program
 
 
 
-        /*??*/ displayBoard;
+        return displayBoard;
 
     }
 
